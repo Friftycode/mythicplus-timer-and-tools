@@ -83,6 +83,14 @@ Every number comes straight from the game client's own Challenge Mode /
 Scenario API. There is no bundled data, no download, and no network access:
 a WoW addon has none at runtime, and this one ships no data files at all.
 
+## Screenshots
+
+![Run timer](assets/screenshots/timer.png)
+![Notes](assets/screenshots/notes.png)
+![Group Finder invite](assets/screenshots/invite.png)
+![Guild keys](assets/screenshots/guild-keys.png)
+![Bloodlust alert](assets/screenshots/lust.png)
+
 ## Install
 
 Copy the `MythicPlusTimerandTools` folder into
